@@ -1,0 +1,8 @@
+string
+nltk
+pandas
+numpy
+matplotlib
+scikit-learn
+
+#to run: pip install -r requirements.txt
